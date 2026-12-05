@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Reservations | Zhong Noodle House</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg border-bottom" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Zhong Noodle House</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#navDrawer" aria-controls="navDrawer" aria-label="Toggle navigation menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="navDrawer" aria-labelledby="navDrawerLabel">
+          <div class="offcanvas-header">
+            <h2 class="offcanvas-title h5" id="navDrawerLabel">Menu</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close navigation menu"></button>
+          </div>
+          <div class="offcanvas-body align-items-center justify-content-between">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="detail.html?id=1">Dish Details</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="contact.html">Contact &amp; Reserve</a>
+              </li>
+            </ul>
+            <div class="d-flex align-items-center gap-2">
+              <button type="button" id="theme-toggle" class="btn btn-outline-secondary btn-sm" aria-pressed="false">Dark mode</button>
+              <span id="saved-count" class="badge theme-primary" aria-live="polite">Saved: 0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="py-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 md:col-8">
+          <h1 class="display-6 fw-bold mb-2">Table Reservations &amp; Inquiries</h1>
+          <p class="lead text-body-secondary mb-4">Book a table, arrange group takeout, or ask about dietary options.</p>
+
+          <form id="contact-form" class="p-4 border rounded" novalidate>
+            <div class="row g-3 mb-3">
+              <div class="col-12 md:col-6">
+                <label for="first-name" class="form-label">First Name</label>
+                <input type="text" id="first-name" name="firstName" class="form-control" required>
+              </div>
+              <div class="col-12 md:col-6">
+                <label for="last-name" class="form-label">Last Name</label>
+                <input type="text" id="last-name" name="lastName" class="form-control" required>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label for="email-input" class="form-label">Email Address</label>
+              <input type="email" id="email-input" name="email" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="topic-select" class="form-label">Inquiry Topic</label>
+              <select id="topic-select" name="topic" class="form-select" required>
+                <option value="">Choose a topic...</option>
+                <option value="reservation">Table Reservation</option>
+                <option value="catering">Group Order &amp; Catering</option>
+                <option value="allergen">Menu &amp; Allergen Question</option>
+                <option value="feedback">Dining Feedback</option>
+              </select>
+            </div>
+
+            <div class="mb-3">
+              <div class="d-flex justify-content-between align-items-center mb-1">
+                <label for="message-input" class="form-label mb-0">Message</label>
+                <span id="char-counter" class="small text-body-secondary" aria-live="polite">0 / 300 characters</span>
+              </div>
+              <textarea id="message-input" name="message" class="form-control" rows="4" maxlength="300" required></textarea>
+            </div>
+
+            <div class="form-check mb-4">
+              <input type="checkbox" id="consent-check" class="form-check-input" required>
+              <label for="consent-check" class="form-check-label">I agree to be contacted regarding my reservation or inquiry.</label>
+            </div>
+
+            <button type="submit" class="btn btn-solid theme-primary">Send Message</button>
+            <p id="form-feedback" class="mt-3 mb-0 fw-semibold" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer border-top py-4 mt-5">
+    <div class="container custom-flex-footer">
+      <div>
+        <p class="fw-semibold mb-1">Zhong Noodle House</p>
+        <p class="small text-body-secondary mb-0">Open Daily: 11:00 AM – 10:00 PM | Dine-In &amp; Takeout</p>
+      </div>
+      <ul class="footer-links list-unstyled mb-0">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="detail.html?id=1">Dish Details</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

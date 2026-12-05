@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dish Details | Zhong Noodle House</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg border-bottom" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Zhong Noodle House</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#navDrawer" aria-controls="navDrawer" aria-label="Toggle navigation menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="navDrawer" aria-labelledby="navDrawerLabel">
+          <div class="offcanvas-header">
+            <h2 class="offcanvas-title h5" id="navDrawerLabel">Menu</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close navigation menu"></button>
+          </div>
+          <div class="offcanvas-body align-items-center justify-content-between">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="detail.html?id=1">Dish Details</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact &amp; Reserve</a>
+              </li>
+            </ul>
+            <div class="d-flex align-items-center gap-2">
+              <button type="button" id="theme-toggle" class="btn btn-outline-secondary btn-sm" aria-pressed="false">Dark mode</button>
+              <span id="saved-count" class="badge theme-primary" aria-live="polite">Saved: 0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="py-5">
+    <div class="container">
+      <div class="mb-4">
+        <p id="detail-category" class="text-uppercase small fw-semibold text-body-secondary mb-1">Signature Noodles</p>
+        <h1 id="detail-title" class="display-6 fw-bold">Classic Rice Noodle Bowl</h1>
+        <p id="detail-lead" class="lead">Silky rice noodles in a slow-simmered broth with tender toppings and fresh herbs.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-12 md:col-8">
+          <img id="detail-image" src="images/noodle-classic.jpg" class="img-fluid rounded mb-4" alt="Classic Rice Noodle Bowl">
+
+          <section class="mb-4" aria-labelledby="story-heading">
+            <h2 id="story-heading" class="h4">Preparation &amp; Tasting Notes</h2>
+            <p id="detail-extra-text" class="mb-2">
+              Our broth is simmered for six hours with pork bones, ginger, and roasted aromatics to achieve a clean yet full-bodied flavour. Each bowl is assembled to order so the rice noodles keep a springy bite.
+              <span id="more-notes" hidden>
+                You can customize your bowl with mild, medium, or house chili oil, extra cilantro, pickled greens, or an added braised egg upon request at the counter.
+              </span>
+            </p>
+            <button type="button" id="read-more-btn" class="btn btn-outline-secondary btn-sm" aria-expanded="false" aria-controls="more-notes">Read more</button>
+          </section>
+
+          <section aria-labelledby="faq-heading">
+            <h2 id="faq-heading" class="h4 mb-3">Frequently Asked Questions</h2>
+            <div class="accordion" id="dishFaqAccordion">
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqOne" aria-expanded="true" aria-controls="faqOne">
+                    Can I adjust the spice level?
+                  </button>
+                </h3>
+                <div id="faqOne" class="accordion-collapse collapse show" data-bs-parent="#dishFaqAccordion">
+                  <div class="accordion-body">
+                    Yes. Every noodle bowl can be prepared non-spicy, mild, medium, or extra spicy with our roasted chili oil served on the side.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqTwo" aria-expanded="false" aria-controls="faqTwo">
+                    Are takeout broths packed separately?
+                  </button>
+                </h3>
+                <div id="faqTwo" class="accordion-collapse collapse" data-bs-parent="#dishFaqAccordion">
+                  <div class="accordion-body">
+                    Yes. For all takeout orders, hot broth and rice noodles are sealed in separate containers so the noodles never turn soft during transit.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqThree" aria-expanded="false" aria-controls="faqThree">
+                    Do you offer allergen information?
+                  </button>
+                </h3>
+                <div id="faqThree" class="accordion-collapse collapse" data-bs-parent="#dishFaqAccordion">
+                  <div class="accordion-body">
+                    Our rice noodles are naturally wheat-free, though soy sauce and sesame oil are used in select toppings. Let our staff know about any allergies before ordering.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <aside class="col-12 md:col-4" aria-label="Dish specifications">
+          <div class="p-4 border rounded mb-4">
+            <h2 class="h5 mb-3">Dish Specifications</h2>
+            <ul class="list-group list-group-flush mb-3">
+              <li class="list-group-item d-flex justify-content-between px-0">
+                <span class="text-body-secondary">Price</span>
+                <strong id="detail-price">$14.50</strong>
+              </li>
+              <li class="list-group-item d-flex justify-content-between px-0">
+                <span class="text-body-secondary">Prep Time</span>
+                <strong id="detail-prep">10 mins</strong>
+              </li>
+              <li class="list-group-item d-flex justify-content-between px-0">
+                <span class="text-body-secondary">Spice Option</span>
+                <strong id="detail-spice">Customizable</strong>
+              </li>
+            </ul>
+            <a href="contact.html" class="btn btn-solid theme-primary w-100">Reserve or Inquire</a>
+          </div>
+
+          <section class="custom-grid-stats p-3 border rounded" aria-label="Dish highlights">
+            <div class="stat-box">
+              <span class="stat-value">6 hrs</span>
+              <span class="stat-label">Broth Simmer</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value">100%</span>
+              <span class="stat-label">Fresh Herbs</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value">4.9★</span>
+              <span class="stat-label">Guest Rating</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value">GF</span>
+              <span class="stat-label">Rice Noodles</span>
+            </div>
+          </section>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer border-top py-4 mt-5">
+    <div class="container custom-flex-footer">
+      <div>
+        <p class="fw-semibold mb-1">Zhong Noodle House</p>
+        <p class="small text-body-secondary mb-0">Open Daily: 11:00 AM – 10:00 PM | Dine-In &amp; Takeout</p>
+      </div>
+      <ul class="footer-links list-unstyled mb-0">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="detail.html?id=1">Dish Details</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

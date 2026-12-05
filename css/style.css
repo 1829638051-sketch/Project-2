@@ -1,0 +1,143 @@
+:root {
+  --luxury-ink: #161412;
+  --luxury-charcoal: #24201c;
+  --luxury-ivory: #f7f4ee;
+  --luxury-paper: #ffffff;
+  --luxury-brass: #b58d4b;
+  --luxury-brass-soft: rgba(181, 141, 75, 0.16);
+  --luxury-border: rgba(22, 20, 18, 0.1);
+}
+
+[data-bs-theme="dark"] {
+  --luxury-ivory: #12100e;
+  --luxury-paper: #191613;
+  --luxury-brass-soft: rgba(212, 172, 106, 0.16);
+  --luxury-border: rgba(255, 255, 255, 0.1);
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--luxury-ivory);
+  color: var(--bs-body-color);
+  letter-spacing: -0.005em;
+}
+
+.navbar {
+  backdrop-filter: blur(14px);
+  background-color: color-mix(in srgb, var(--luxury-ivory) 82%, transparent);
+  border-bottom-color: var(--luxury-border) !important;
+  padding-block: 1.05rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-brand {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.35rem;
+  font-weight: 600 !important;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--bs-body-color) !important;
+}
+
+.nav-link {
+  font-size: 0.88rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-weight: 500;
+  opacity: 0.78;
+  transition: opacity 0.2s ease, color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  opacity: 1;
+  color: var(--luxury-brass) !important;
+}
+
+.theme-primary {
+  background-color: var(--luxury-ink) !important;
+  border-color: var(--luxury-ink) !important;
+  color: #f7f4ee !important;
+  letter-spacing: 0.04em;
+}
+
+[data-bs-theme="dark"] .theme-primary {
+  background-color: var(--luxury-brass) !important;
+  border-color: var(--luxury-brass) !important;
+  color: #14110e !important;
+}
+
+.btn-solid.theme-primary {
+  padding: 0.72rem 1.75rem;
+  border-radius: 2px;
+  font-size: 0.88rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 600;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.btn-solid.theme-primary:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+.hero-banner {
+  background:
+    radial-gradient(circle at 88% 18%, var(--luxury-brass-soft), transparent 42%),
+    linear-gradient(180deg, var(--luxury-ivory) 0%, color-mix(in srgb, var(--luxury-ivory) 88%, var(--luxury-brass) 12%) 100%);
+  border-bottom-color: var(--luxury-border) !important;
+  padding-block: 4.5rem !important;
+}
+
+.hero-banner h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 500 !important;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.status-pill {
+  display: inline-block;
+  padding: 0.35rem 0.9rem;
+  border-radius: 2px;
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-weight: 600;
+  color: var(--luxury-brass);
+  border: 1px solid color-mix(in srgb, var(--luxury-brass) 45%, transparent);
+  background: transparent;
+}
+
+.hero-img-frame {
+  position: relative;
+  padding: 0.75rem;
+  border: 1px solid color-mix(in srgb, var(--luxury-brass) 35%, transparent);
+  background: var(--luxury-paper);
+}
+
+.hero-img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  display: block;
+}
+
+#catalogue-heading {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+#menu-cards .card {
+  background-color: var(--luxury-paper);
+  border: 1px solid var(--luxury-border);
+  border-radius: 2px;
+  overflow: hidden;
+  height: 100%;
+  box-shadow: 0 12px 28px -20px rgba(0, 0, 0, 0.35);
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
